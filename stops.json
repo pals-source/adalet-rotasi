@@ -1,0 +1,972 @@
+{
+  "title_tr": "İstanbul Adalet Rotası",
+  "title_en": "İstanbul Justice Route",
+  "curator": "Yunus Özak",
+  "stated_distance_km": 8,
+  "stated_duration_min": 110,
+  "computed_distance_m": 8180,
+  "computed_walk_min": 113,
+  "source": "İAR Rehber Kitap (TR) ve IstAdaletRotasiEN_dijital (EN), küratörün yazılı izniyle",
+  "stops": [
+    {
+      "stop_number": 1,
+      "title_tr": "Hazzopulo Pasajı",
+      "subtitle_tr": null,
+      "title_en": "Hazzopulo Passage",
+      "subtitle_en": null,
+      "description_tr": [
+        "1871’de Rum tüccar Hristaki Hazzopulo tarafından inşa edilen pasaj, Osmanlı’nın çokkültürlü kamusal yaşamının ve entelektüel hareketliliğin simgesidir.",
+        "‘Namık Kemal’ İbret gazetesini burada çıkardı, Vatan Yahut Silistre’yi bu pasajda yazdı.",
+        "Ardından tutuklanarak Kıbrıs’a sürüldü. Pasaj, Genç Osmanlılardan sonra Jön Türklerin de uğrak noktasıydı.",
+        "Günümüzde ise mülkiyet ve miras davalarının gölgesinde esaslı bir restorasyona ihtiyaç duyuyor. Geçmişin fikir ve özgürlük mücadelesi, bugünün kentsel hafızasıyla iç içe yaşıyor."
+      ],
+      "description_en": [
+        "Built in 1871 by the Greek merchant Hristaki Hazzopulo, this passage is a symbol of the multicultural public life and intellectual vibrancy of the late Ottoman period.",
+        "Namık Kemal published the newspaper İbret here and wrote Vatan Yahut Silistre within this passage. Shortly afterward, he was arrested and exiled to Cyprus.",
+        "After the Young Ottomans, the passage also became a meeting point for the Young Turks.",
+        "Today, the building stands in the shadow of ownership and inheritance disputes and is in urgent need of proper restoration. The intellectual and freedom struggles of the past continue to coexist with today’s urban memory."
+      ],
+      "distance_to_next_m": 90,
+      "minutes_to_next": 1,
+      "image": "images/durak-01.jpg",
+      "source_page": 9,
+      "image_size": [
+        455,
+        722
+      ],
+      "est_audio_sec_tr": 30,
+      "est_audio_sec_en": 40,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 2,
+      "title_tr": "Eski Beyoğlu Adliyesi",
+      "subtitle_tr": "Tepebaşı",
+      "title_en": "Former Beyoğlu Courthouse",
+      "subtitle_en": "Tepebaşı",
+      "description_tr": [
+        "Bugün tepebaşından meşrutiyet caddesine döndüğünüzde, İngiliz konsolosluğunun yanında bilindik bir otel görürsünüz.",
+        "İşte bu otelden 27 yıl önce burada Beyoğlu Adliyesi bulunuyordu. Dönemin Mülk sahibinin Adalet Bakanlığına karşı açtığı davayla Adalet Bakanlığı binadan 1999 yılının başında tahliye edilmişti.",
+        "Yani, dönemin dosyaya bakan Hakimi, kendisi dahil tüm adliyeyi binadan tahliye ettiren karara bizatihi imza atmıştı. Bu dava, dönemin yargı bağımsızlığına ve ‘İstanbul’da Hakimler Var!’ sözüne dair sembolik bir örnektir.",
+        "Kaderin garip cilvesidir ki zamanında burada Osmanlı tarihinin ilk otellerinden Royal Hotel vardı. Yaklaşık 200 yıl sonra yer hala otel olarak faaliyet gösteriyor."
+      ],
+      "description_en": [
+        "When you turn from Tepebaşı toward Meşrutiyet Avenue today, you see a familiar hotel next to the British Consulate.",
+        "Until 27 years ago, this building housed the Beyoğlu Courthouse. Following a lawsuit filed by the property owner against the Ministry of Justice, the courthouse was evacuated in early 1999.",
+        "Remarkably, the judge handling the case signed the decision that led to the evacuation of the entire courthouse, including his own office. This case stands as a symbolic example of judicial independence and the saying, “There are judges in İstanbul.”",
+        "Ironically, the same site once hosted the Royal Hotel, one of the first hotels in Ottoman history. Nearly 200 years later, the location continues to function as a hotel."
+      ],
+      "distance_to_next_m": 200,
+      "minutes_to_next": 3,
+      "image": "images/durak-02.jpg",
+      "source_page": 11,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 42,
+      "est_audio_sec_en": 47,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 3,
+      "title_tr": "Galatasaray Lisesi",
+      "subtitle_tr": "Mekteb-i Sultani",
+      "title_en": "Galatasaray High School",
+      "subtitle_en": "Mekteb-i Sultani",
+      "description_tr": [
+        "Adalet Rotası’nın önemli duraklarından biri de Galatasaray Lisesi (Mekteb-i Sultani). Çünkü ülkemizin ilk hukuk okulu burada kurulmuştu.",
+        "Evet yanlış duymadınız, 1874’te burada kurulan Mekteb-i Hukuk-ı Sultani, Osmanlı’da modern anlamda açılan ilk hukuk okuluydu.",
+        "Medrese geleneğinin yanında, pozitif hukuk ve modern yargı anlayışının temellerinin atıldığı bir dönemden bahsediyoruz.",
+        "Mecelle, Roma Hukuku ve Milletler Hukuku gibi dersler burada sistematik biçimde okutuldu. Hukuk, ilk kez akademik bir disiplin olarak Galatasaray Lisesinde ele alındı.",
+        "Bugün İstiklal Caddesinde önünden sık sık geçtiğimiz bu yapı, yalnızca bir lise değil; Osmanlı’dan modern hukuk anlayışının yeşerdiği mekânların başında geliyor."
+      ],
+      "description_en": [
+        "One of the most important stops of the Justice Route is Galatasaray High School, because Türkiye’s first modern law school was established here.",
+        "In 1874, the Mekteb-i Hukuk-ı Sultani was founded on this site, marking the beginning of modern legal education in the Ottoman Empire.",
+        "Alongside the traditional madrasa system, courses such as the Mecelle, Roman Law, and International Law were taught systematically. Law was addressed as an academic discipline for the first time here.",
+        "Today, as we pass by this building on İstiklal Avenue, we often forget that it is not merely a high school, but one of the birthplaces of modern legal thought in İstanbul."
+      ],
+      "distance_to_next_m": 500,
+      "minutes_to_next": 10,
+      "image": "images/durak-03.jpg",
+      "source_page": 13,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 42,
+      "est_audio_sec_en": 43,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 4,
+      "title_tr": "Tophane Saint Joseph Fransız Yetimhanesi",
+      "subtitle_tr": null,
+      "title_en": "Tophane Saint Joseph French Orphanage",
+      "subtitle_en": null,
+      "description_tr": [
+        "Galatasaray Lisesi’nden yokuş aşağı indiğinizde yaklaşık 500 metre sonra Boğazkesen Caddesi’nde, sağınızda tarihi bir kapı görürsünüz.",
+        "İçeri adım attığınızda Beyoğlu’nun keşmekeşi bir anda kesilir; yerini kuş sesleri, yeşillikler içinde huzurlu bir bahçe ve zamandan kopmuş bir sükûnet alır.",
+        "Burası Tophane Saint Joseph Fransız Yetimhanesi’dir.",
+        "1866’da Sultan Abdülaziz’in, kolera salgınındaki hizmetleri nedeniyle Hayırsever Kızlar Cemiyeti’ne bağışladığı arsa üzerine inşa edildi. Tesis, 1937’ye kadar yetimhane ve okul olarak kullanılmış.",
+        "Sonrasında tütün ve kartonpiyer atölyesine dönüşmüş.",
+        "2022’de, devam eden hukuki ihtilaflara ve mahkeme kararlarına rağmen kartonpiyer atölyesi ve kafe tahliye edilerek boşaltıldı. Bahçesi Tophane mekan adıyla belediye tesisine dönüştürüldü.",
+        "Mekân, 2025 yılı başından beri Adalet Rotasının duraklarından biriydi. Ne güzel bir rastlantı ki 2025 Eylül ayında İstanbul Bienali’nde de yerini aldı.",
+        "Adalet ve Sanatın rotası kesişti. Ve Bienal sayesinde uzun yıllardır az bilinen yetimhane, binlerce kişi tarafından ziyaret edilir hale geldi. Kentin ortak belleğine tekrar açıldı.",
+        "Sözün özü burası sadece tarihi bir yapı değil; mülkiyet, kamu yararı ve dayanışmanın mekansal bir tanıklığı aynı zamanda."
+      ],
+      "description_en": [
+        "Descending from Galatasaray High School, after approximately 500 meters on Boğazkesen Avenue, a historic gate appears on the right.",
+        "Once inside, the chaos of Beyoğlu fades away, replaced by birdsong, greenery, and a timeless calm.",
+        "This is the Tophane Saint Joseph French Orphanage.",
+        "Built in 1866 on land donated by Sultan Abdülaziz to the Daughters of Charity for their services during a cholera epidemic, the complex functioned as an orphanage and school until 1937.",
+        "Later, it was used as a tobacco and stucco workshop.",
+        "In 2022, despite ongoing legal disputes and court rulings, the workshop and café were evacuated. The garden was converted into a municipal facility known as Tophane Mekan.",
+        "Since early 2025, the site has been part of the Justice Route. Coincidentally, it also became a venue of the İstanbul Biennial in September 2025.",
+        "Here, the routes of justice and art intersected. Through the Biennial, a long-overlooked orphanage reopened to public memory and welcomed thousands of visitors.",
+        "This place is not merely a historic building, but a spatial testimony to property rights, public interest, and solidarity."
+      ],
+      "distance_to_next_m": 180,
+      "minutes_to_next": 3,
+      "image": "images/durak-04.jpg",
+      "source_page": 15,
+      "image_size": [
+        455,
+        722
+      ],
+      "est_audio_sec_tr": 74,
+      "est_audio_sec_en": 71,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 5,
+      "title_tr": "Baltazzi Apartmanı",
+      "subtitle_tr": "Tomtom",
+      "title_en": "Baltazzi Apartment",
+      "subtitle_en": "Tomtom",
+      "description_tr": [
+        "Adalet Rotasında bu kez durağımız Galata Bankerlerinden Baltazzi Ailesi Apartmanı.",
+        "Baltazziler, Levanten bir aile. Hikâyeleri Venedik’ten İzmir’e, oradan da 19. yüzyılda İstanbul’a uzanıyor. Osmanlı’nın son döneminde özellikle ticaret, finans ve bankacılık alanlarında önemli roller oynamışlar. Galata Bankerlerinden olan aile, Osmanlı’nın ilk bankası olan Dersaadet Bankası’nın kurucuları arasında yer alıyor.",
+        "Bu banka Osmanlı’da modern bankacılık uygulamalarının ve ilk kambiyo (döviz) işlemlerinin öncüsü olmuş. Bu yönüyle Baltazzi’ler, sadece banker değil, aynı zamanda ticaret hukuku ve finansal sözleşmelerin gelişimine katkı sunan öncül aktörler olmuş.",
+        "Bugün Tomtom’daki Baltazzi Konağı, Galata–Pera hattının çok katmanlı ticari ve hukuki geçmişini sessizce taşıyan yapılardan biri."
+      ],
+      "description_en": [
+        "At this stop, we encounter the apartment building of the Baltazzi family, one of the Galata bankers.",
+        "The Baltazzis were a Levantine family whose story extends from Venice to İzmir, and later to İstanbul in the 19th century. They played significant roles in trade, finance, and banking during the late Ottoman period.",
+        "As founders of the Dersaadet Bank, the first modern bank of the Ottoman Empire, they pioneered modern banking practices and early foreign exchange transactions.",
+        "Beyond banking, the Baltazzi family contributed to the development of commercial law and financial contracts.",
+        "Today, the Baltazzi Mansion in Tomtom silently carries the layered commercial and legal history of the Galata–Pera axis."
+      ],
+      "distance_to_next_m": 80,
+      "minutes_to_next": 1,
+      "image": "images/durak-05.jpg",
+      "source_page": 17,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 45,
+      "est_audio_sec_en": 44,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 6,
+      "title_tr": "Venedik Sarayı",
+      "subtitle_tr": "Palazzo di Venezia",
+      "title_en": "Venetian Palace",
+      "subtitle_en": "Palazzo di Venezia",
+      "description_tr": [
+        "Adalet Rotası’nda bu kez sıradaki durağımız Venedik Sarayı (Palazzo di Venezia)",
+        "Tomtom’da “küçük İtalya” olarak bilinen yerdeyiz.",
+        "Venedik Sarayı, hiç şüphesiz Osmanlı–Venedik ilişkilerinin en somut izlerinden biri.",
+        "Venedikliler, Osmanlı topraklarında sürekli elçi ve konsolos bulundurma hakkını elde eden ilk devletlerden olmuş.",
+        "18. yüzyılın sonlarında neo-klasik üslupla yenilenen bina, sırasıyla Fransız ve Habsburg yönetimlerine geçmiş. 1919’dan itibaren ise İtalya’nın İstanbul’daki diplomatik sürekliliğinin merkezi haline gelmiş.",
+        "Osmanlı döneminde konsolosluk yapılarının yalnızca diplomatik merkezler olmadığını da belirtelim.",
+        "O dönemlerde kapitülasyonlar çerçevesinde konsolosluk binalarında, konsolosluk mahkemeleri de faaliyet gösteriyordu.",
+        "Bu yönüyle Venedik Sarayı, Galata-Pera hattındaki çoklu hukuk düzeninin önemli örneklerinden biridir."
+      ],
+      "description_en": [
+        "We now arrive at the Venetian Palace, located in Tomtom, an area often referred to as “Little Italy.”",
+        "The Venetian Palace is one of the most tangible symbols of Ottoman–Venetian relations. Venice was among the first states granted the right to maintain permanent ambassadors and consuls within Ottoman territory.",
+        "Renovated in neoclassical style in the late 18th century, the building later passed to French and Habsburg control, before becoming the center of Italy’s diplomatic presence in İstanbul from 1919 onward.",
+        "During the Ottoman period, consulates were not merely diplomatic offices; under the capitulations, they also hosted consular courts.",
+        "In this respect, the Venetian Palace stands as a key example of the plural legal order that once existed along the Galata–Pera line."
+      ],
+      "distance_to_next_m": 20,
+      "minutes_to_next": 1,
+      "image": "images/durak-06.jpg",
+      "source_page": 19,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 45,
+      "est_audio_sec_en": 48,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 7,
+      "title_tr": "Eski Fransız Mahkemesi",
+      "subtitle_tr": null,
+      "title_en": "Former French Court",
+      "subtitle_en": null,
+      "description_tr": [
+        "Tomtom’daki Eski Fransız Mahkemesindeyiz. Bugün Fransız Pierre Loti İlkokulu olarak kullanılan Mahkeme binası, 1844’te Elçiliğe bağlı olarak inşa edilmiş.",
+        "Osmanlı’nın son döneminde, hukuk sistemi kapitülasyonların etkisi altındaydı. Yabancı devletler, kendi tebaalarıyla ilgili uyuşmazlıkları konsolosluk mahkemelerinde görüyordu.",
+        "Bu bina da Fransa himayesindeki şahıs ve şirketler için yetkili yargı merciiydi.",
+        "Yapıyı yakından incelediğimizde, cephesi mimari bir tarzdan ziyade adeta bir hukuk bildirgesini andırır. Modern devletin omurgası sayılan yasama-yürütme-yargı erklerine atıflar görürüz. Binanın cephesinde yer alan “Lois-Justice-Force” (Yasa-Adalet-Güç) ifadeleri ve altındaki kabartma semboller dikkat çeker:",
+        "Lois (Yasa) altında terazi, kılıç ve asa, Justice (Adalet) altında kitabe, Force (Güç) altında ise üç başlı mızrak ve çapa görülmektedir."
+      ],
+      "description_en": [
+        "We are now at the Former French Court in Tomtom, today used as the Pierre Loti French Primary School. The building was constructed in 1844 under the French Embassy.",
+        "In the late Ottoman period, the legal system was heavily shaped by capitulations. Foreign states adjudicated disputes involving their citizens through consular courts.",
+        "This building served as the judicial authority for individuals and companies under French protection.",
+        "Its façade resembles a legal manifesto rather than a purely architectural style. The inscriptions “Lois-Justice-Force” (Law-Justice-Power) and their symbolic reliefs reflect the pillars of the modern state."
+      ],
+      "distance_to_next_m": 60,
+      "minutes_to_next": 1,
+      "image": "images/durak-07.jpg",
+      "source_page": 21,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 48,
+      "est_audio_sec_en": 37,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 8,
+      "title_tr": "Terra Santa Manastırı",
+      "subtitle_tr": null,
+      "title_en": "Terra Santa Monastery",
+      "subtitle_en": null,
+      "description_tr": [
+        "Eski Fransız Mahkemesi’nin hemen solundan dik ve dar bir yokuştan yukarı çıkıyoruz şimdi de.",
+        "Yokuş boyunca solumuzda bizi takip eden tarihi yapının duvarları arasında klostrofobik ve gizemli bir yol bu.",
+        "Yokuşun bitiminde kısa bir nefeslenme anında, solumuzda eski, sade ama etkileyici bir giriş belirir.",
+        "İşte burası, İstanbul’daki Katolik dünyası için yüzyıllardır özel bir anlam taşıyan Terra Santa Manastırıdır.",
+        "16. yüzyıldan bugüne uzanan Fransisken Manastırı Terra Santa, Beyoğlu’nun dini çeşitliliğini yansıtır. Terra Santa, Katolik bir tarikat olan Fransiskenlerin o dönem Fransız elçiliğine bağlı dini kurumudur.",
+        "Ayazması ve şapeliyle Katolik dünyasının İstanbul’daki tarihi sembollerinden biridir.",
+        "Vakıflar Genel Müdürlüğü tarafından yürütülen ve yaklaşık 14 yıl süren restorasyonu geçtiğimiz yıllarda sona erdi.",
+        "Ardından yapı bir süreliğine Beyoğlu Belediyesi’ne tahsis edildi. O dönemde vatandaşların özellikle gençlerin ve öğrencilerin yoğun ilgisine mazhar oldu.",
+        "Daha sonra bu tahsis herhangi bir gerekçe belirtilmeksizin geri alındı.",
+        "Adalet Rotası’nda Terra Santa, inanç özgürlüğünün önemini hatırlatan duraklardan biri."
+      ],
+      "description_en": [
+        "Climbing the steep and narrow street just left of the Former French Court, we reach the Terra Santa Monastery.",
+        "Dating back to the 16th century, this Franciscan monastery reflects Beyoğlu’s religious diversity. It functioned as a Catholic institution under the protection of the French Embassy.",
+        "Its chapel and holy spring make it one of the enduring symbols of Catholic presence in İstanbul.",
+        "Following a 14-year restoration led by the General Directorate of Foundations, the building was temporarily allocated to the Beyoğlu Municipality, becoming especially popular among young people and students.",
+        "Later, this allocation was revoked without explanation. Within the Justice Route, Terra Santa stands as a reminder of freedom of belief."
+      ],
+      "distance_to_next_m": 40,
+      "minutes_to_next": 1,
+      "image": "images/durak-08.jpg",
+      "source_page": 23,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 68,
+      "est_audio_sec_en": 44,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 9,
+      "title_tr": "Glavani Apartmanı",
+      "subtitle_tr": null,
+      "title_en": "Glavani Apartment",
+      "subtitle_en": null,
+      "description_tr": [
+        "Terra Santa Manastırı’nı geride bırakıp adalet rotasını takip ediyoruz. Birkaç adım ilerde, Postacılar sokağının başında dikkat çekici bir apartman görürüz.",
+        "Pera’nın kalabalığında gizlenmiş, kentin çok katmanlı kültür, sermaye ve siyaset tarihine tanıklık etmiş duraklardan biri: Glavani Apartmanı.",
+        "Bu 19. yüzyıl yapısı, Fransız Levanten Glavani Ailesi’ne aittir. Glavaniler, dönemin Galata bankerlerinin tipik bir temsilcisidir ve Osmanlı Bankası’nın kurucuları arasında yer almışlardır.",
+        "İttihat ve Terakki’nin gizli toplantılarına ev sahipliği yapması, binayı Osmanlı’nın son dönemindeki siyasal mücadelenin tanıklarından biri hâline getirir.",
+        "Cumhuriyet döneminde ise apartman, Türkiye’de sinema tarihi ve popüler kültür çalışmalarının öncü isimlerinden Levanten Giovanni Scognamillo’ya ev sahipliği yaparak entelektüel belleğe eklemlenir.",
+        "Glavani Apartmanı, Beyoğlu’nda sermaye, siyaset ve entelektüel üretimin kesiştiği şahsına münhasır mekanlardan biridir."
+      ],
+      "description_en": [
+        "A few steps beyond Terra Santa, at the entrance of Postacılar Street, we encounter the Glavani Apartment.",
+        "This 19th-century building belonged to the French Levantine Glavani family. The Glavanis were a typical example of the Galata bankers of their time and were among the founders of the Ottoman Bank.",
+        "The apartment hosted secret meetings of the Committee of Union and Progress, becoming a witness to the political struggles of the late Ottoman period.",
+        "In the Republican era, it housed Giovanni Scognamillo, a pioneering figure in Turkish cinema history and popular culture studies.",
+        "The Glavani Apartment is one of Beyoğlu’s unique spaces where capital, politics, and intellectual production intersect."
+      ],
+      "distance_to_next_m": 100,
+      "minutes_to_next": 1,
+      "image": "images/durak-09.jpg",
+      "source_page": 25,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 52,
+      "est_audio_sec_en": 43,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 10,
+      "title_tr": "İstanbul Barosu",
+      "subtitle_tr": null,
+      "title_en": "İstanbul Bar Association",
+      "subtitle_en": null,
+      "description_tr": [
+        "1878’de kurulan İstanbul Barosu, dünyanın en eski hukuk kurumlarından biri. Sadece meslek örgütü olarak değil tarihsel duruşu ve hafızası ile ülkemizin en köklü kurumlarından birinden bahsediyoruz.",
+        "150 yıllık tarihinde şehirdeki çok farklı mekanlarda yer aldı. 1960’lardan 2014’e kadar merkezi İstiklal Caddesindeki Baro Han binasıydı.",
+        "Yıkılan Baro Han yerine 2017’de mevcut bina inşa edildi. Yapının bulunduğu ara sokağın ismi Av. Orhan Adli Apaydın sokağıdır. Apaydın, sıkıyönetim ve darbe dönemlerinde avukatlık onurunu, özgürlüğü pahasına savunan İstanbul Barosunun unutulmaz başkanlarındandır."
+      ],
+      "description_en": [
+        "Founded in 1878, the İstanbul Bar Association is among the oldest legal institutions in the world.",
+        "Throughout its 150-year history, it operated from various locations across the city. From the 1960s until 2014, its headquarters was Baro Han on İstiklal Avenue.",
+        "After Baro Han was demolished, the current building was constructed in 2017. The street is named after lawyer Orhan Adli Apaydın, one of the Bar Association’s most memorable presidents, known for defending the honor of the legal profession during periods of martial law and coups."
+      ],
+      "distance_to_next_m": 180,
+      "minutes_to_next": 2,
+      "image": "images/durak-10.jpg",
+      "source_page": 27,
+      "image_size": [
+        455,
+        721
+      ],
+      "est_audio_sec_tr": 36,
+      "est_audio_sec_en": 34,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 11,
+      "title_tr": "Narmanlı Han",
+      "subtitle_tr": null,
+      "title_en": "Narmanlı Han",
+      "subtitle_en": null,
+      "description_tr": [
+        "Adalet Rotası’na İstiklal Caddesi’nden devam ediyoruz. Tünel yönünde sağda son dönemin popüler mekanı Narmanlı Han’ı görüyoruz.",
+        "1831’de İtalyan mimar Giuseppe Fossati tarafından inşa edilen yapı, uzun yıllar Rus İmparatorluğu’nun İstanbul Büyükelçiliği ve Konsolosluğu olarak kullanıldı. 1880’de yeni elçilik binasının yapılmasından sonra da Rus diplomatik bürolarına hizmet vermeyi sürdürdü. Osmanlı’nın son döneminde burada Rus hapishanesi faaliyet gösteriyordu.",
+        "1933’te bina Narmanlı kardeşler tarafından satın alındı. Yapı, zamanla sanat ve edebiyat çevrelerinin önemli bir üretim mekânına dönüştü.",
+        "Aliye Berger, Ahmet Hamdi Tanpınar, Bedri Rahmi Eyüboğlu burada yaşadı ve çalıştı. Türkiye Ermeni basınının köklü yayın organı Jamanak da uzun yıllar hanı merkez olarak kullandı.",
+        "Yapı, 2018’de tamamlanan restorasyonla yeniden açıldı. Ancak avlunun betonla kaplanması ve yeşil alanın ticari birimlere dönüşmesi yoğun eleştirilere yol açtı.",
+        "Narmanlı Han bugün popüler bir buluşma mekânı olsa da; diplomasi, konsolosluk hapishanesi, sanat ve basın tarihini aynı çatı altında birleştiren çok katmanlı bir hafıza mekânı olma özelliğini korur."
+      ],
+      "description_en": [
+        "We continue the Route of Justice along Istiklal Street. On the right, toward Tünel, we see Narmanlı Han, a popular venue in recent years.",
+        "Built in 1831 by the Italian architect Giuseppe Fossati, the building was used for many years as the Embassy and Consulate of the Russian Empire in Istanbul. After the construction of the new embassy building in 1880, it continued to serve as Russian diplomatic offices. In the late Ottoman period, the building functioned as a Russian prison.",
+        "In 1933, the building was purchased by the Narmanlı brothers. Over time, it became an important place of production for artists and writers. Aliye Berger, Ahmet Hamdi Tanpınar, and Bedri Rahmi Eyüboğlu lived and worked here. Jamanak, one of the long-established publications of the Turkish Armenian press, was also headquartered in the building for many years.",
+        "The structure reopened after a restoration completed in 2018. However, covering the courtyard with concrete and replacing green areas with commercial units led to strong criticism.",
+        "Today, although Narmanlı Han is a popular meeting place, it remains a multilayered site of memory that brings together the histories of diplomacy, a consular prison, art, and the press under one roof."
+      ],
+      "distance_to_next_m": 600,
+      "minutes_to_next": 10,
+      "image": "images/durak-11.jpg",
+      "source_page": 29,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 68,
+      "est_audio_sec_en": 78,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 12,
+      "title_tr": "İngiliz Karakolu",
+      "subtitle_tr": null,
+      "title_en": "British Police Station",
+      "subtitle_en": null,
+      "description_tr": [
+        "Tünel meydanından yokuş aşağı doğru iniyoruz. Galata Kulesi’ni geçiyor, Galata Kulesi Sokağı’na sapıyoruz.",
+        "Sokağın ilerisinde solda 15 numaralı müstakil yapının önünde duruyoruz. İki katlı, cumbalı bir bina.",
+        "Burası eski İngiliz Karakolu.",
+        "1904 yılında inşa edilmiş. İngiliz hapishanesi ve Konsolosluk Mahkemesi olarak kullanılmış.",
+        "İstanbul’un işgal yıllarında ise İngiliz karakolu olmuş. Yapı aslında nezarethane, istihbarat ve sorgu merkezi olarak kullanılıyormuş.",
+        "Kuvâ-yi Milliyecileri izlemeye çalışan İngiliz istihbaratının merkezi olarak bilinirmiş. İç duvarlarda gözaltında tutulan Türk direnişçilere ait yazı ve izlerin bulunduğu söylenir.",
+        "Bina 90’larda restore edildi. Giriş katı kafe üst katı ise mimarlık ofisi olarak kullanıldı."
+      ],
+      "description_en": [
+        "We walk downhill from Tünel Square, pass Galata Tower, and turn into Galata Kulesi Street.",
+        "Further along the street, we stop in front of the detached building at number 15 on the left—a two-story structure with bay windows.",
+        "This is the former British Police Station.",
+        "Built in 1904, it was used as a British prison and Consular Court.",
+        "During the occupation of İstanbul, it served as a British police station and functioned as a detention, intelligence, and interrogation center.",
+        "It was known as the headquarters of British intelligence monitoring members of the Kuva-yi Milliye. It is said that writings and traces left by detained Turkish resistance fighters can still be found on the interior walls.",
+        "The building was restored in the 1990s; the ground floor operated as a café, while the upper floor was used as an architecture office."
+      ],
+      "distance_to_next_m": 120,
+      "minutes_to_next": 1,
+      "image": "images/durak-12.jpg",
+      "source_page": 31,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 43,
+      "est_audio_sec_en": 56,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 13,
+      "title_tr": "Ceneviz Podestası",
+      "subtitle_tr": null,
+      "title_en": "Genoese Podestà",
+      "subtitle_en": null,
+      "description_tr": [
+        "Ceneviz döneminden kalan Galata’nın en eski binalarından biri var karşımızda: Ceneviz Sarayı.",
+        "1316 yılında inşa edilen yapı, Galata’daki Ceneviz kolonisinin yöneticisi Podestà’nın sarayıydı.",
+        "Galata, Konstantiniyye’den ayrı, özerk bir statüye sahipti. Ceneviz Sarayı Galata’nın özerkliğinin bir sembolüydü.",
+        "Kozmopolit Galata’nın tanıklarından biri olan bina hala zamana direniyor.",
+        "Bugün itibarı ile ciddi bir restorasyona ihtiyacı var ve maalesef her geçen gün formunu yitiriyor."
+      ],
+      "description_en": [
+        "Before us stands one of the oldest surviving buildings of Galata from the Genoese period: the Genoese Palace.",
+        "Built in 1316, the structure served as the residence of the Podestà, the administrator of the Genoese colony in Galata.",
+        "Galata had an autonomous status separate from Constantinople, and the Genoese Palace symbolized this autonomy.",
+        "A witness to cosmopolitan Galata, the building still resists time today.",
+        "However, it is in serious need of restoration and unfortunately loses its form a little more each day."
+      ],
+      "distance_to_next_m": 60,
+      "minutes_to_next": 1,
+      "image": "images/durak-13.jpg",
+      "source_page": 33,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 28,
+      "est_audio_sec_en": 33,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 14,
+      "title_tr": "Sen Piyer Han",
+      "subtitle_tr": null,
+      "title_en": "St. Pierre Han",
+      "subtitle_en": null,
+      "description_tr": [
+        "Şimdiki durağımız Sen Piyer Han. Buranın çok çarpıcı bir hikayesi var. Mimarlık, Avukatlık ve baro tarihi ile de yakından ilintili.",
+        "İstanbul’daki ilk baro, sanılanın aksine 1878’de kurulan bugünkü İstanbul Barosu değil. Kentin bilinen ilk barosu 1870 yılında Galata’da kurulan Konstantiniyye Barosu.",
+        "Konstantiniyye Barosu; Osmanlı vatandaşı gayrimüslim avukatlar ile İstanbul’da faal Avrupalı hukukçuların ortak girişimiyle kuruldu. Sicilinde Osmanlı vatandaşı Rum ve Ermeniler ile Avrupa ülkelerinden 30’u aşkın avukat yer alıyordu.",
+        "Nitekim Konstantiniyye Barosunun üyelerinden Aleksandr Meryem Kuli, 1878’de kurulan bugünkü İstanbul Barosu’nun da ilk başkanı olacaktı.",
+        "İşte Konstantiniyye Barosu Galata’daki Sen Piyer Han’da kuruldu. Osmanlı Bankası’nın kuruluşuna da tanıklık yapan ilklerin Hanı, dönemin hukukçu, banker ve mimarlarının buluştuğu önemli bir merkezdi.",
+        "Sen Piyer Han yeniden gün yüzüne çıkacağı günü bekliyor."
+      ],
+      "description_en": [
+        "Our next stop is St. Pierre Han, a place with a striking story closely linked to architecture, the legal profession, and bar history.",
+        "Contrary to common belief, the first bar association in İstanbul was not the İstanbul Bar Association founded in 1878. The city’s earliest known bar was the Constantinople Bar, established in Galata in 1870.",
+        "The Constantinople Bar was founded through the joint initiative of non-Muslim Ottoman lawyers and European legal professionals active in İstanbul. Its registry included more than 30 lawyers—Ottoman Greek and Armenian citizens as well as lawyers from various European countries.",
+        "Indeed, one of its members, Aleksandr Meryem Kuli, later became the first president of today’s İstanbul Bar Association established in 1878.",
+        "The Constantinople Bar was founded here, in St. Pierre Han. Also a witness to the founding of the Ottoman Bank, this “Inn of Firsts” was an important hub where lawyers, bankers, and architects of the period gathered.",
+        "St. Pierre Han awaits the day it will once again come to light."
+      ],
+      "distance_to_next_m": 130,
+      "minutes_to_next": 2,
+      "image": "images/durak-14.jpg",
+      "source_page": 35,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 55,
+      "est_audio_sec_en": 66,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 15,
+      "title_tr": "Galata Mahkemesi",
+      "subtitle_tr": null,
+      "title_en": "Galata Court",
+      "subtitle_en": null,
+      "description_tr": [
+        "Sokağın adı, burada bulunan eski kadılık makamına işaret eder.",
+        "İstanbul’un fethinden sonra şehrin adli düzeni yeniden kuruldu. Kent dört kadılığa ayrıldı: İstanbul (Tarihi Yarımada), Eyüp, Galata ve Üsküdar.",
+        "Bazı kaynaklara göre Perşembe Pazarı Caddesi ile Bekar ve Zencefil sokaklarının çevrelediği adadaki Saksı Han, Osmanlı döneminde mahkeme binası olarak kullanılmış.",
+        "Saksı Han’ın 18. yüzyıla ait olduğu düşünülmekle birlikte, alt katlardaki tuğla ve taş işçiliği burada daha önce inşa edilmiş bir Ceneviz yapısının varlığına işaret etmektedir. Osmanlı döneminde mevcut Ceneviz mimarisi üzerine ilave yapılar eklenerek hanın genişletildiğini ve bugünkü formuna kavuşturulduğunu göstermektedir.",
+        "Bu katmanlı yapı, Galata’nın Ceneviz’den Osmanlı’ya ve günümüze uzanan hafızasını yansıtır."
+      ],
+      "description_en": [
+        "The name of the street refers to the former kadı (judge) office located here.",
+        "After the conquest of Istanbul, the city’s judicial order was reorganized. The city was divided into four kadılıks: Istanbul (the Historic Peninsula), Eyüp, Galata, and Üsküdar.",
+        "According to certain sources, Saksı Han, located on the block bordered by Perşembe Pazarı Street and Bekar and Zencefil Streets, was used as a courthouse during the Ottoman period.",
+        "Although Saksı Han is believed to date back to the 18th century, the brick and stone masonry on the lower floors indicates the existence of a previously constructed Genoese building. During the Ottoman period, additional structures were added on top of the existing Genoese building, expanding it to its current form.",
+        "This layered structure reflects Galata’s historical memory, spanning from its Genoese origins through the Ottoman era to the present day."
+      ],
+      "distance_to_next_m": 1600,
+      "minutes_to_next": 22,
+      "image": "images/durak-15.jpg",
+      "source_page": 37,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 47,
+      "est_audio_sec_en": 56,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 16,
+      "title_tr": "Dördüncü Vakıf Han",
+      "subtitle_tr": null,
+      "title_en": "Fourth Vakıf Han",
+      "subtitle_en": null,
+      "description_tr": [
+        "Rotada şimdi de tarihi yarımadaya geçiyoruz. Eminönü’ne doğru ilerliyoruz.",
+        "Karşımızda Dördüncü Vakıf Han.",
+        "Bugün otel olarak kullanılan bu yapı, Osmanlı’daki vakıf sisteminin en güçlü izlerinden biri.",
+        "Osmanlı’da vakıfların yalnızca hayır faaliyeti olmadığını; mülkiyet, kira gelirleri ve sosyal hizmetlerin finansmanı üzerinden işleyen bir hukuk düzeni kurduğunu burada net biçimde görüyoruz.",
+        "Cumhuriyet’in ilk yıllarında bina bir süre İstanbul Barosu’na da ev sahipliği yapmış.",
+        "Mimar Kemalettin imzalı bu yapı, hukukun yalnızca mahkeme salonlarında değil; mülkiyet ve vakıflar hukuku üzerinden nasıl kurulduğunu hatırlatıyor.",
+        "Yakın geçmişte restore edildi.",
+        "Bir sonraki durakta, adaletin kamuyla kurduğu ilişki daha da görünür hâle gelecek."
+      ],
+      "description_en": [
+        "We now move toward the Historic Peninsula, heading to Eminönü.",
+        "Before us stands the Dördüncü Vakıf Han.",
+        "Today used as a hotel, the building is one of the strongest architectural traces of the Ottoman waqf system.",
+        "Here we clearly see that waqfs in the Ottoman Empire were not merely charitable institutions but formed a legal order based on property ownership, rental income, and the financing of social services.",
+        "In the early years of the Republic, the building also hosted the İstanbul Bar Association for a period.",
+        "Designed by Architect Kemalettin, the structure reminds us that law was established not only in courtrooms but also through property and waqf law.",
+        "It was restored in the recent past.",
+        "At the next stop, the relationship between justice and the public sphere will become even more visible."
+      ],
+      "distance_to_next_m": 50,
+      "minutes_to_next": 1,
+      "image": "images/durak-16.jpg",
+      "source_page": 39,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 44,
+      "est_audio_sec_en": 53,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 17,
+      "title_tr": "Sanasaryan Han",
+      "subtitle_tr": "Eski Sirkeci Adliyesi",
+      "title_en": "Sanasaryan Han",
+      "subtitle_en": "Former Sirkeci Courthouse",
+      "description_tr": [
+        "Bugün dışarıdan bakıldığında lüks bir otel olarak görülen bu yapı, İstanbul’un en ağır adalet ve güvenlik hafızalarından birini taşır: Sanasaryan Han.",
+        "1890’ların sonunda, Erzurumlu Ermeni hayırsever Mıgırdiç Sanasaryan tarafından ticari han olarak inşa edildi.",
+        "Cumhuriyet’in ilk yıllarında bina İstanbul Emniyet Müdürlüğü olarak kullanıldı. Bodrum katlardaki dar, karanlık sorgu hücreleri hafızalara “tabutluklar” olarak kazındı. 1940’lı ve 50’li yıllardaki siyasi soruşturmalar sırasında birçok aydın burada tutuldu, sorgulandı, işkence gördü.",
+        "Nazım Hikmet, Sabahattin Ali, Aziz Nesin, Kemal Tahir, Vedat Türkali, Ece Ayhan, Attilâ İlhan, Mihri Belli, Nihal Atsız, Alparslan Türkeş, Ahmed Arif, İlhan Selçuk, Ruhi Su…",
+        "Deniz Gezmiş de İstanbul Hukuk Fakültesi bahçesinde gözaltına alındıktan sonra bir süre burada tutuldu.",
+        "Bu bina, Türkiye’de düşünce ve ifade özgürlüğü tartışmalarının somut mekânlarından biri hâline geldi.",
+        "Sonraki yıllarda yapı Sirkeci Adliyesi’ne dönüştürüldü; uzun süre iş, sulh ve asliye hukuk mahkemeleri burada faaliyet gösterdi. Aynı koridorlar, bir dönem ağır siyasi sorgulara, başka bir dönem gündelik hukuk uyuşmazlıklarına ev sahipliği yaptı.",
+        "Han’ın hikâyesi yalnızca bunlarla sınırlı değil. Ermeni Patrikhanesi ile Devlet arasında neredeyse 100 yıldır mülkiyet davaları sürmektedir.",
+        "Sanasaryan Han, Cumhuriyet tarihinin en uzun süren davalarından birinin tanığıdır.",
+        "Tapu tescil davaları Patriklik aleyhine sonuçlansa da Anayasa Mahkemesi bireysel başvuru kararında Patrikhane’nin mülkiyet hakkının ihlal edildiğine hükmetti.",
+        "Bugün yapı otel olarak işletiliyor."
+      ],
+      "description_en": [
+        "Today, viewed from the outside as a luxury hotel, this building carries one of Istanbul’s heaviest memories of justice and security: Sanasaryan Han.",
+        "It was constructed in the late 1890s by the Armenian philanthropist from Erzurum, Mıgırdiç Sanasaryan, as a commercial inn.",
+        "In the early years of the Republic, the building was used as the Istanbul Police Headquarters. The narrow, dark interrogation cells in the basement became etched into memory as the “coffin cells” (tabutluklar). During the political investigations of the 1940s and 1950s, many intellectuals were detained, interrogated, and tortured here.",
+        "Nazım Hikmet, Sabahattin Ali, Aziz Nesin, Kemal Tahir, Vedat Türkali, Ece Ayhan, Attilâ İlhan, Mihri Belli, Nihal Atsız, Alparslan Türkeş, Ahmed Arif, İlhan Selçuk, Ruhi Su…",
+        "Deniz Gezmiş was also held here for a period after being detained in the courtyard of Istanbul Faculty of Law.",
+        "The building thus became one of the tangible sites in Turkey’s debates on freedom of thought and expression.",
+        "In later years, it was converted into the Sirkeci Courthouse, where labor courts, civil courts of peace, and courts of first instance operated for a long time. The same corridors once witnessed harsh political interrogations and later everyday legal disputes.",
+        "The story of the Han is not limited to these aspects. For nearly a century, property disputes have continued between the Armenian Patriarchate and the State.",
+        "Sanasaryan Han has witnessed one of the longest-running legal cases in the history of the Republic.",
+        "Although the title deed registration lawsuits were concluded against the Patriarchate, the Constitutional Court, in its individual application decision, ruled that the Patriarchate’s right to property had been violated.",
+        "Today, the building operates as a hotel."
+      ],
+      "distance_to_next_m": 180,
+      "minutes_to_next": 3,
+      "image": "images/durak-17.jpg",
+      "source_page": 41,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 94,
+      "est_audio_sec_en": 110,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 18,
+      "title_tr": "Büyük Postane",
+      "subtitle_tr": null,
+      "title_en": "Grand Post Office",
+      "subtitle_en": null,
+      "description_tr": [
+        "Rotada birkaç adım sonra bu kez karşımızda başka bir abidevi yapı var: Büyük Postane.",
+        "Sirkeci’de yalnızca bir posta binası değil; devletin kurumsal ve yazılı hafızasının merkeziydi burası.",
+        "Tebligatlar, celpler, resmî yazışmalar burada hazırlanırdı.",
+        "Mahkeme kararları, duruşma günleri, icra emirleri yıllarca bu binadan yola çıktı.",
+        "Adaletin görünmeyen ama vazgeçilmez tarafı burada işledi.",
+        "Büyük Postane Sultanahmet Adliyesi’nin adeta lojistik merkeziydi.",
+        "Mimar Vedat Tek imzalı yapı bugün hâlâ ayakta. Artık büyük ölçüde dijitalleşen tebligatlar, bir dönem kâğıt, mühür ve fiziki dolaşım üzerinden işleyen hukuki düzenin hafızasını bu yapıda taşır."
+      ],
+      "description_en": [
+        "A few steps further along the route, another monumental building appears before us: the Grand Post Office.",
+        "In Sirkeci, this was not merely a postal building but the center of the state’s institutional and written memory.",
+        "Official notices, summonses, and correspondence were prepared here.",
+        "Court decisions, hearing dates, and enforcement orders departed from this building for many years.",
+        "The invisible yet indispensable side of justice operated here.",
+        "The Grand Post Office functioned as the logistical center of the Sultanahmet Courthouse.",
+        "Designed by Architect Vedat Tek, the building still stands today.",
+        "While legal notifications have largely been digitalized, this structure carries the memory of a legal system once operating through paper, seals, and physical circulation."
+      ],
+      "distance_to_next_m": 160,
+      "minutes_to_next": 2,
+      "image": "images/durak-18.jpg",
+      "source_page": 43,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 40,
+      "est_audio_sec_en": 46,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 19,
+      "title_tr": "Orient Bank",
+      "subtitle_tr": null,
+      "title_en": "Orient Bank",
+      "subtitle_en": null,
+      "description_tr": [
+        "20. yüzyılın başında Almanlar tarafından inşa edilen Deutsche Orient Bank binasındayız.",
+        "Yapı, Germanya Han olarak da bilinir.",
+        "Dönemin, Alman sermayesinin İstanbul’daki finans merkeziydi.",
+        "İstanbul’un işgali sırasında binaya el konuldu.",
+        "II. Dünya Savaşı yıllarında banka kapatıldı ve tasfiye edildi.",
+        "Bugün yapı, otel olarak kullanılıyor.",
+        "Bina popüler kültürde de iz bıraktı. Bir kısmı İstanbul’da çekilen Skyfall filminin açılış sahnesinde görürüz tarihi yapıyı. 007 James Bond, bu binanın görkemli kapısından çıkar ve İstanbul’daki soluksuz kovalamaca başlar.",
+        "Deutsche Orient Bank, bankacılığın, finans ve uluslararası hukukun özellikle savaş ve çatışma dönemlerinde ne kadar kırılgan hâle gelebildiğini hatırlatır."
+      ],
+      "description_en": [
+        "We are now at the Deutsche Orient Bank building, constructed by Germans in the early 20th century.",
+        "The building is also known as Germanya Han.",
+        "It was the financial center of German capital in İstanbul at the time.",
+        "During the occupation of İstanbul, the building was confiscated.",
+        "The bank was closed and liquidated during World War II.",
+        "Today, the building is used as a hotel.",
+        "It also left its mark on popular culture. We see it in the opening scene of the film Skyfall, parts of which were shot in İstanbul. James Bond exits through its monumental doors, and a breathless chase begins through the city.",
+        "Deutsche Orient Bank reminds us how fragile banking, finance, and international law can become during periods of war and conflict."
+      ],
+      "distance_to_next_m": 750,
+      "minutes_to_next": 8,
+      "image": "images/durak-19.jpg",
+      "source_page": 45,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 42,
+      "est_audio_sec_en": 50,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 20,
+      "title_tr": "Gülhane Çocuk Mahkemeleri",
+      "subtitle_tr": null,
+      "title_en": "Gülhane Juvenile Courts",
+      "subtitle_en": null,
+      "description_tr": [
+        "Şimdi de Gülhane’ye doğru çıkıyoruz. Gülhane Parkı’nın girişinin tam karşısında, Roman sütunlarıyla dikkat çeken iki katlı bir yapı göze çarpar.",
+        "1875’te Askerî Lise olarak inşa edilmiş zamanla Mülkiye Mektebi olmuş.",
+        "İstanbul’un işgali sırasında Fransız Karargâhı’na dönüşmüş.",
+        "Cumhuriyet döneminde bir süre adli tıp binasıymış.",
+        "12 Eylül’den sonra bu kez Devlet Güvenlik Mahkemeleri yerleşmiş binaya.",
+        "Yıllar geçmiş.",
+        "Bina bu defa İstanbul Çocuk Mahkemelerine tahsis edilmiş.",
+        "Bu durak, Türkiye’de çocuk davalarının kurumsal geçmişine dair az bilinen ama önemli bir hatırlatmadır. Şimdilerde bir üniversitenin güzel sanatlar fakültesine ev sahipliği yapıyor."
+      ],
+      "description_en": [
+        "We now head up toward Gülhane. Directly opposite the entrance to Gülhane Park stands a two-story building distinguished by its Roman columns.",
+        "Built in 1875 as a Military High School, it later became the School of Civil Administration (Mülkiye).",
+        "During the occupation of İstanbul, it was converted into a French Headquarters.",
+        "In the Republican period, it served for a time as a forensic medicine building.",
+        "After September 12, it housed the State Security Courts.",
+        "Years passed.",
+        "This time, the building was allocated to the İstanbul Juvenile Courts.",
+        "This stop is a little-known but important reminder of the institutional history of juvenile trials in Turkey.",
+        "Today, it hosts the fine arts faculty of a university."
+      ],
+      "distance_to_next_m": 500,
+      "minutes_to_next": 6,
+      "image": "images/durak-20.jpg",
+      "source_page": 47,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 40,
+      "est_audio_sec_en": 46,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 21,
+      "title_tr": "Eski Darülfünun Binası",
+      "subtitle_tr": null,
+      "title_en": "Former Darülfünun Building",
+      "subtitle_en": null,
+      "description_tr": [
+        "Adalet Rotası’nda Sultanahmet’e varıyoruz.",
+        "Ayasofya’nın denize bakan tarafına doğru yürüyoruz.",
+        "Bugün burada kayda değer bir şey yokmuş gibi görünür. Oysa bir zamanlar bu noktada İstanbul’un görkemli Adliye Sarayı yükseliyordu.",
+        "Aralık 1933’te, bir gece çıkan yangın eşi benzeri görülmemiş şiddette bir lodosla birleşti. Alevler saatler içinde dönemin adliye sarayını yok etti.",
+        "Yapımı 17 yıl süren görkemli yapı 1 gecede yok oldu. Yalnızca bir bina değil, bir dönemin hukuki hafızası da kayboldu.",
+        "Yapı, Tanzimat döneminde üniversite binası olarak inşa edilmişti. Ondan çok daha önce ise bu alan, Bizans İmparatorluğu’nun 330’dan 1081’e kadar imparatorluk merkezi olan Büyük Saray (Kutsal Saray) kompleksinin bir parçasıydı. Yaklaşık yedi asır boyunca imparatorluk yönetiminin kalbi burada attı. Bugün o büyük mirastan geriye çok az kalıntı kaldı.",
+        "Osmanlı’nın son yıllarında ve Cumhuriyet’in ilk döneminde ise bina İstanbul Adliyesi olarak hizmet verdi; İstanbul Barosu da burada faaliyet gösterdi. İmparatorluktan Cumhuriyet’e geçişin sancılı yıllarına tanıklık eden sembolik bir mekândı.",
+        "Yangınla birlikte mahkeme dosyaları, tapu kayıtları, İstanbul Barosu arşivi ve imparatorluğun adli arşivinin önemli bir bölümü yok oldu.",
+        "Osmanlı’dan Cumhuriyet’e devreden hukuki süreklilik, yazılı kayıtlarıyla birlikte kül oldu.",
+        "Bugün o bina yerinde yok.",
+        "Ama yürüdüğümüz bu rota, şehrin tarihindeki en büyük kayıplardan birini hatırlatıyor.",
+        "Hukukun hafızası bazen yalnızca kalan belgelerde değil, yitip giden kayıplarda saklı."
+      ],
+      "description_en": [
+        "We arrive at Sultanahmet on the Justice Route.",
+        "We walk toward the sea-facing side of Hagia Sophia.",
+        "Today, nothing remarkable seems to stand here. Yet once, on this very spot, rose Istanbul’s magnificent Courthouse Palace.",
+        "In December 1933, a nighttime fire combined with an exceptionally violent southwesterly wind (lodos). Within hours, the flames destroyed the courthouse of the era.",
+        "The magnificent structure, whose construction took 17 years, disappeared in a single night. Not only a building, but also the legal memory of an era was lost.",
+        "The structure had originally been built during the Tanzimat era as a university building. Long before that, the site had formed part of the Great Palace (Sacred Palace) complex — the imperial center of the Byzantine Empire from 330 to 1081. For nearly seven centuries, the heart of imperial rule beat here. Today, very little remains of that vast legacy.",
+        "In the final years of the Ottoman Empire and the early Republican period, the building served as the Istanbul Courthouse; the Istanbul Bar Association was also housed there. It was a symbolic space that witnessed the turbulent transition from empire to republic.",
+        "With the fire, court files, land registry records, the archives of the Istanbul Bar, and a significant portion of the empire’s judicial archives were destroyed.",
+        "The legal continuity passed from the Ottoman Empire to the Republic turned to ashes together with its written records.",
+        "Today, the building no longer exists.",
+        "Yet the route we walk reminds us of one of the greatest losses in the city’s history.",
+        "The memory of law is sometimes preserved not only in the documents that survive, but also in what has been irretrievably lost."
+      ],
+      "distance_to_next_m": 200,
+      "minutes_to_next": 2,
+      "image": "images/durak-21.jpg",
+      "source_page": 49,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 94,
+      "est_audio_sec_en": 111,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 22,
+      "title_tr": "Sultanahmet Cezaevi",
+      "subtitle_tr": null,
+      "title_en": "Sultanahmet Prison",
+      "subtitle_en": null,
+      "description_tr": [
+        "Eski Sultanahmet Cezaevinin önündeyiz.",
+        "Uzun yıllar boyunca burası, özellikle düşünce suçlularının(!) ve siyasi mahkûmların tutulduğu bir cezaeviydi.",
+        "Necip Fazıl, Nâzım Hikmet, Can Yücel, Aziz Nesin, Orhan Kemal, Kemal Tahir, Vedat Türkali gibi isimler burada yatarken birçok unutulmaz edebi eser kaleme almışlar.",
+        "Bugün aynı yapı restore edilmiş hâliyle karşımızda duruyor; artık bir otel.",
+        "Bir zamanlar zorunlu ziyaretçilerin üzerine kapıların kilitlendiği yerde şimdi misafirlere anahtarlar teslim ediliyor.",
+        "Bu durak, tutsaklık ve özgürlüğün mekânlar üzerinden nasıl yer değiştirebildiğini en çıplak haliyle gösteriyor."
+      ],
+      "description_en": [
+        "We stand before the former Sultanahmet Prison.",
+        "For many years, it held primarily so-called “thought criminals” and political prisoners.",
+        "Figures such as Necip Fazıl, Nâzım Hikmet, Can Yücel, Aziz Nesin, Orhan Kemal, Kemal Tahir, and Vedat Türkali served sentences here and produced unforgettable literary works.",
+        "Today, the same building stands restored before us—now functioning as a hotel.",
+        "Where doors once locked people inside against their will, keys are now handed to guests.",
+        "This stop starkly illustrates how captivity and freedom can change places through architecture."
+      ],
+      "distance_to_next_m": 230,
+      "minutes_to_next": 3,
+      "image": "images/durak-22.jpg",
+      "source_page": 51,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 36,
+      "est_audio_sec_en": 34,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 23,
+      "title_tr": "Ayasofya Meydanı",
+      "subtitle_tr": null,
+      "title_en": "Hagia Sophia Square",
+      "subtitle_en": null,
+      "description_tr": [
+        "İstanbul’da Ayasofya ve Sultanahmet Meydanı çevresi, Bizans Konstantinopolis’inin hukuki ve idari merkeziydi. Büyük Saray ve Augustaion Meydanı bu bölgede yer alırdı. İmparatorluk kararları burada alınırdı.",
+        "Ayasofya’dan Çemberlitaş’a uzanan bugünkü Divanyolu, antik dönemin Mese Caddesi’dir. Bu caddede Bizans dönemimin hukuk mahkemeleri bulunuyordu.",
+        "Yine Konstantinopolis’te Avukatlar “ordo advocatorum” adıyla örgütlenmişti. Mesleğe kabul ve disiplin kuralları vardı. Bu yapı, tarihteki en eski avukatlık örgütü olarak bilinir.",
+        "6. yüzyılda İmparator Justinianus döneminde Codex Justinianus, Digesta, Institutiones ve Novellae hazırlandı. Bu metinler Corpus Juris Civilis olarak anılır. Roma hukukunun ilk büyük ve sistematik kodifikasyonudur. Avrupa kıta hukukunun temelini oluşturmuştur.",
+        "Bugün Ayasofya’dan Divanyolu’na yürürken, yalnızca tarihî bir yolu değil, dünya hukuk tarihinin ilklerinin şekillendiği bir hattı takip edersiniz."
+      ],
+      "description_en": [
+        "In Istanbul, the area surrounding Hagia Sophia and Sultanahmet Meydanı was the legal and administrative center of Byzantine Constantinople. The Great Palace and the Augustaion Square were located in this area. Imperial decisions were made here.",
+        "Today’s Divanyolu, stretching from Hagia Sophia to Çemberlitaş, was the ancient Mese Avenue. During the Byzantine period, courts of law were located along this street.",
+        "In Constantinople, lawyers were organized under the name “ordo advocatorum.” There were rules governing admission to the profession and disciplinary procedures. This structure is regarded as the oldest lawyer organization in history.",
+        "In the 6th century, during the reign of Emperor Justinian, the Codex Justinianus, Digesta, Institutiones, and Novellae were compiled. These texts are collectively known as the Corpus Juris Civilis. It represents the first great and systematic codification of Roman law and formed the foundation of European continental law.",
+        "Today, when you walk from Hagia Sophia to Divanyolu, you are not simply following a historic road, but tracing a route where some of the earliest milestones of world legal history were shaped."
+      ],
+      "distance_to_next_m": 550,
+      "minutes_to_next": 7,
+      "image": "images/durak-23.jpg",
+      "source_page": 53,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 52,
+      "est_audio_sec_en": 70,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 24,
+      "title_tr": "Sultanahmet Adliyesi",
+      "subtitle_tr": null,
+      "title_en": "Sultanahmet Courthouse",
+      "subtitle_en": null,
+      "description_tr": [
+        "Cumhuriyet döneminde inşa edilen Sultanahmet Adliyesindeyiz.",
+        "Uzun yıllar İstanbul’un kalbi sayılan bu yapı; mahkeme salonları, hâkim ve savcı odaları, icra daireleriyle şehrin adalet merkeziydi. Siyasi davalardan gündelik hukuki işlemlere kadar pek çok süreç burada görüldü.",
+        "Zaman zaman kamuoyunun yakından takip ettiği yargılamalara, kalabalık duruşma günlerine ve uzun bekleyişlere sahne oldu.",
+        "2011 yılında adliyenin taşınmasıyla bu işlev sona erdi.",
+        "Bugün bina, Cumhuriyet dönemi yargı pratiğinin izlerini taşıyan önemli bir durak olarak adalet rotasında yerini koruyor.",
+        "Bazı binalar boşalsa da hatıralarda yaşıyor."
+      ],
+      "description_en": [
+        "We are now at the Sultanahmet Courthouse, built during the Republican period.",
+        "For many years, this building—considered the heart of İstanbul—served as the city’s center of justice with its courtrooms, judges’ and prosecutors’ offices, and enforcement departments.",
+        "From political trials to everyday legal procedures, countless processes were conducted here.",
+        "It hosted widely followed trials, crowded hearing days, and long waits.",
+        "With the relocation of the courthouse in 2011, this function came to an end.",
+        "Today, the building retains its place on the Justice Route as an important stop bearing the traces of Republican judicial practice.",
+        "Some buildings may be emptied, but they continue to live on in memory."
+      ],
+      "distance_to_next_m": 400,
+      "minutes_to_next": 5,
+      "image": "images/durak-24.jpg",
+      "source_page": 55,
+      "image_size": [
+        457,
+        722
+      ],
+      "est_audio_sec_tr": 37,
+      "est_audio_sec_en": 43,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 25,
+      "title_tr": "Çemberlitaş Hamamı",
+      "subtitle_tr": null,
+      "title_en": "Çemberlitaş Hamam",
+      "subtitle_en": null,
+      "description_tr": [
+        "Çemberlitaş tramvay durağının hemen yanında, Mimar Sinan’ın 1584’te inşa ettiği Çemberlitaş Hamamı var.",
+        "Açıldığı günden bu yana işlevini kaybetmeden ayakta kalabilmiş bir yapı bu. Bugün hâlâ faal olmasıyla Osmanlı’dan günümüze ulaşan en eski ticari işletme olarak kabul ediliyor.",
+        "Aynı zamanda, vakıf sistemiyle kurulan ticari yapıların nasıl uzun ömürlü olabildiğini gösteren canlı bir örnek.",
+        "Yürüyüşümüz Divanyolu caddesinden Beyazıt meydanına doğru devam ediyor.",
+        "Hukuk bazen şehirdeki küçük bir ayrıntıda gizli."
+      ],
+      "description_en": [
+        "Right next to the Çemberlitaş tram stop stands the Çemberlitaş Bath, built by Mimar Sinan in 1584.",
+        "It is a structure that has remained in continuous use since the day it opened and is still operating today, making it one of the oldest commercial enterprises surviving from the Ottoman period to the present.",
+        "It also serves as a living example of how commercial structures established through the waqf system could endure for centuries.",
+        "Our walk continues along Divanyolu Street toward Beyazıt Square.",
+        "Sometimes law is hidden in a small detail within the city."
+      ],
+      "distance_to_next_m": 850,
+      "minutes_to_next": 11,
+      "image": "images/durak-25.jpg",
+      "source_page": 57,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 31,
+      "est_audio_sec_en": 37,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 26,
+      "title_tr": "İstanbul Üniversitesi",
+      "subtitle_tr": null,
+      "title_en": "İstanbul University",
+      "subtitle_en": null,
+      "description_tr": [
+        "Burası İstanbul Üniversitesi, Beyazıt Kampüsü.",
+        "Türkiye’de üniversite eğitiminin kurumsallaştığı yerdeyiz. Medrese, darülfunun ve üniversite ile kadim şehrin eğitim geleneğini tüm yönleri ile yansıtan yegane kurumlardan.",
+        "Medrese olarak evveliyatı Fatih Sultan Mehmet dönemine dayanmakta. 1863’teki ilk Darülfünun denemesi sonrasında 1900 yılında Darülfünun-ı Şahane olarak kuruldu. 1933 reformuyla İstanbul Üniversitesi adını aldı.",
+        "Modern yükseköğretimin ve hukuk eğitiminin önemli kilometre taşlarından biri."
+      ],
+      "description_en": [
+        "This is İstanbul University, Beyazıt Campus.",
+        "We are at the site where university education became institutionalized in Türkiye—one of the rare institutions reflecting the city’s educational tradition through the madrasa, darülfünun, and modern university.",
+        "Its origins as a madrasa date back to the reign of Fatih Sultan Mehmet. Following the first Darülfünun attempt in 1863, it was founded in 1900 as Darülfünun-ı Şahane and took the name İstanbul University with the 1933 reform. It represents one of the key milestones of modern higher education and legal education."
+      ],
+      "distance_to_next_m": 350,
+      "minutes_to_next": 5,
+      "image": "images/durak-26.jpg",
+      "source_page": 59,
+      "image_size": [
+        457,
+        721
+      ],
+      "est_audio_sec_tr": 27,
+      "est_audio_sec_en": 35,
+      "latitude": null,
+      "longitude": null
+    },
+    {
+      "stop_number": 27,
+      "title_tr": "Nadir Eserler Kütüphanesi",
+      "subtitle_tr": null,
+      "title_en": "Rare Books Library",
+      "subtitle_en": null,
+      "description_tr": [
+        "Beyazıt’tan Süleymaniye’ye yürürken, Besim Ömer Paşa Caddesi üzerinde etkileyici ve vakur bir yapı karşımıza çıkıyor.",
+        "1912 yılında Medreset’ül Kudat (Kadılar Medresesi) olarak inşa edilmiş. Kadılara hukuk eğitiminin verildiği bu yapının mimarı ise Kemalettin Bey.",
+        "Cumhuriyet döneminde Darülfünun’a devredilmiş ve 1 Aralık 1924’te kütüphane olarak hizmet vermeye başlamış. 1933 reformuyla İstanbul Üniversitesi’nin bir parçası olmuş.",
+        "Bugün kütüphanede yaklaşık 93 bin cilt nadir eser bulunuyor. El yazmaları, kitaplar, haritalar, gazeteler ve II. Abdülhamid koleksiyonu bu hafızanın parçası.",
+        "Mustafa Kemal Atatürk, İstanbul’a gelişlerinde bu kütüphaneden kitaplar ödünç alarak okurmuş. O kitaplar bugün özel olarak muhafaza ediliyor.",
+        "Ve rotamız sona eriyor.",
+        "Hafıza devam ediyor."
+      ],
+      "description_en": [
+        "Walking from Beyazıt toward Süleymaniye along Besim Ömer Paşa Street, we encounter an impressive and dignified building.",
+        "Built in 1912 as Medreset’ül Kudat (School of Ottoman Judges), where judges received legal education, the building was designed by Kemalettin Bey.",
+        "It was transferred to the Darülfünun during the Republican period and began serving as a library on December 1, 1924. With the 1933 reform, it became part of İstanbul University.",
+        "Today, the library houses approximately 93,000 rare volumes, including manuscripts, books, maps, newspapers, and the Abdülhamid II Collection.",
+        "Mustafa Kemal Atatürk is known to have borrowed books from this library during his visits to İstanbul; those books are now preserved separately.",
+        "And here, our route comes to an end.",
+        "Memory continues."
+      ],
+      "distance_to_next_m": null,
+      "minutes_to_next": null,
+      "image": "images/durak-27.jpg",
+      "source_page": 61,
+      "image_size": [
+        455,
+        721
+      ],
+      "est_audio_sec_tr": 46,
+      "est_audio_sec_en": 48,
+      "latitude": null,
+      "longitude": null
+    }
+  ]
+}
