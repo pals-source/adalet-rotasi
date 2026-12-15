@@ -1,4 +1,4 @@
-const V='iar-v2';
+const V='iar-v3';
 const CORE=['./','index.html','stops.json','manifest.webmanifest','icon.png','icon-192.png','apple-touch-icon.png'];
 const IMGS=["images/durak-01.jpg", "images/durak-02.jpg", "images/durak-03.jpg", "images/durak-04.jpg", "images/durak-05.jpg", "images/durak-06.jpg", "images/durak-07.jpg", "images/durak-08.jpg", "images/durak-09.jpg", "images/durak-10.jpg", "images/durak-11.jpg", "images/durak-12.jpg", "images/durak-13.jpg", "images/durak-14.jpg", "images/durak-15.jpg", "images/durak-16.jpg", "images/durak-17.jpg", "images/durak-18.jpg", "images/durak-19.jpg", "images/durak-20.jpg", "images/durak-21.jpg", "images/durak-22.jpg", "images/durak-23.jpg", "images/durak-24.jpg", "images/durak-25.jpg", "images/durak-26.jpg", "images/durak-27.jpg"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(CORE).then(()=>c.addAll(IMGS).catch(()=>{}))).then(()=>self.skipWaiting()))});

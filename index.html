@@ -45,7 +45,7 @@ img{display:block;max-width:100%}
 </header>
 
 <style>
-main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+main{padding-bottom:calc(88px + env(safe-area-inset-bottom))}
 .view{display:none}.view.on{display:block}
 .hero{position:relative;height:min(58vh,460px);overflow:hidden;background:var(--g)}
 .hero img{width:100%;height:100%;object-fit:cover;opacity:.85}
@@ -145,19 +145,19 @@ main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
 .rates button{min-height:36px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:13px;font-weight:600}
 .rates button.on{background:var(--g);color:#F8F5ED;border-color:var(--g)}
 .det p.cur{background:var(--sage);border-radius:10px;box-shadow:0 0 0 8px var(--sage)}
-#mini{position:fixed;z-index:29;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));width:min(540px,calc(100% - 28px));display:none;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:18px;background:var(--g);color:#F8F5ED;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+#mini{position:fixed;z-index:29;left:50%;transform:translateX(-50%);bottom:calc(74px + env(safe-area-inset-bottom));width:min(540px,calc(100% - 28px));display:none;align-items:center;gap:10px;padding:8px 8px 8px 14px;border-radius:18px;background:var(--g);color:#F8F5ED;box-shadow:0 8px 24px rgba(0,0,0,.2)}
 #mini.on{display:flex}
 #mini .mt{flex:1;border:0;background:none;color:inherit;text-align:left;padding:4px 0}
 #mini .mt b{display:block;font-size:14px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 #mini .mt small{opacity:.75;font-size:12px}
 #mini .pbtn{width:44px;height:44px;background:#F8F5ED;color:#29483E}
 #mini .x{width:40px;height:40px;border-radius:50%;border:0;background:rgba(248,245,237,.12);color:#F8F5ED;flex:none}
-body.mini main{padding-bottom:calc(160px + env(safe-area-inset-bottom))}
+body.mini main{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 .vid{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#152821}
 .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vid button{position:absolute;inset:0;border:0;background:linear-gradient(135deg,#29483E,#152821);color:#F8F5ED;display:grid;place-items:center;align-content:center;gap:10px;font-weight:600;padding:16px;text-align:center}
 .vid button i{width:64px;height:64px;border-radius:50%;background:#F8F5ED;display:grid;place-items:center}
-.toast{position:fixed;left:50%;bottom:calc(100px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:40;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;z-index:40;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.on{opacity:1}
 </style>
 <section class="view det" id="v-durak"></section>
@@ -222,12 +222,14 @@ body.mini main{padding-bottom:calc(160px + env(safe-area-inset-bottom))}
 </main>
 
 <style>
-#tabs{position:fixed;touch-action:none;z-index:30;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom));width:min(560px,calc(100% - 20px));display:grid;grid-template-columns:repeat(5,1fr);padding:6px;border-radius:26px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.6);-webkit-backdrop-filter:blur(22px) saturate(1.6);border:1px solid var(--line);box-shadow:0 10px 30px rgba(0,0,0,.16)}
-#tabs a{display:grid;justify-items:center;gap:2px;padding:7px 2px;border-radius:20px;color:var(--mut);text-decoration:none;font-size:11px;font-weight:600;min-height:52px}
-#tabs a.on{background:var(--sage);color:var(--g)}
+#tabs{position:fixed;touch-action:none;z-index:30;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));max-width:100%;padding:6px max(8px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-right));background:light-dark(rgba(248,245,237,.88),rgba(21,28,25,.88));backdrop-filter:blur(24px) saturate(1.6);-webkit-backdrop-filter:blur(24px) saturate(1.6);border-top:1px solid var(--line)}
+#tabs a{display:grid;justify-items:center;gap:3px;padding:4px 2px;color:var(--mut);text-decoration:none;font-size:11px;font-weight:600;min-height:50px}
+#tabs a span{display:grid;place-items:center;width:56px;height:30px;border-radius:15px;transition:background .2s}
+#tabs a.on{color:var(--g)}
+#tabs a.on span{background:var(--sage)}
 :root[data-theme=dark] #tabs a.on{color:#cfe0d3}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) #tabs a.on{color:#cfe0d3}}
-#tabs svg{width:23px;height:23px}
+#tabs svg{width:22px;height:22px}
 </style>
 <nav id="tabs" aria-label="Menü"></nav>
 <div id="mini" role="region" aria-label="Mini oynatıcı"><button class="mt" id="mini-open"><b id="mini-t"></b><small id="mini-s"></small></button><button class="pbtn" id="mini-pp" aria-label="Oynat/duraklat"></button><button class="x" id="mini-x" aria-label="Kapat">✕</button></div>
@@ -306,7 +308,7 @@ $('mini-open').onclick=()=>{location.hash='durak-'+P.n};
  else if('speechSynthesis' in window&&window.SpeechSynthesisUtterance){A.kind='web';speechSynthesis.getVoices()}
  if(S.length)sync()})();
 
-function tabs(){$('tabs').innerHTML=ROUTES.map((r,i)=>`<a href="#${r}" data-r="${r}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[i]}</svg>${esc(t().tabs[i])}</a>`).join('')}
+function tabs(){$('tabs').innerHTML=ROUTES.map((r,i)=>`<a href="#${r}" data-r="${r}"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICONS[i]}</svg></span>${esc(t().tabs[i])}</a>`).join('')}
 
 function kesfet(){const x=t();$('h-tag').textContent=x.htag;$('h-title').textContent=x.htitle;$('h-sub').textContent=x.hsub;
  const km8=R?Math.round(R.stated_distance_km):8;
