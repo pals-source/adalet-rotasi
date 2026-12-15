@@ -336,7 +336,7 @@ function kesfet(){const x=t();$('h-tag').textContent=x.htag;$('h-title').textCon
  $('k-st-t').textContent=x.stt;$('k-st-all').textContent=x.all;
  $('k-strip').innerHTML=S.map(s=>`<button data-s="${s.stop_number}"><img loading="lazy" src="${esc(s.image)}" alt=""><b>${s.stop_number}. ${esc(title(s))}</b><small>${esc(sub(s)||'')}</small></button>`).join('');
  $('k-yt-t').textContent=x.ytt;$('k-yt-all').textContent=x.all;
- const kv=()=>{$('k-yt').innerHTML=VIDS?`<div class="vstrip">${VIDS.slice(0,3).map(q=>`<button data-vid="${esc(q.id)}"><img loading="lazy" onerror="this.style.visibility='hidden'" src="${thumb(q.id)}" alt=""><b>${esc(q.title)}</b></button>`).join('')}</div>`:ytCard()};kv();
+ const kv=()=>{$('k-yt').innerHTML=VIDS?`<div class="vstrip">${VIDS.slice().reverse().slice(0,3).map(q=>`<button data-vid="${esc(q.id)}"><img loading="lazy" onerror="this.style.visibility='hidden'" src="${thumb(q.id)}" alt=""><b>${esc(q.title)}</b></button>`).join('')}</div>`:ytCard()};kv();
  if(EMBED&&!VIDS)loadVids().then(v=>{if(v&&(location.hash===''||location.hash==='#kesfet'))kv()});
  $('k-man-t').textContent=x.mant;$('k-man').textContent=x.man;}
 
@@ -367,7 +367,7 @@ const watched=new Set(store.get('watched',[]));
 const vdate=(d)=>{try{return new Date(d).toLocaleDateString(L==='en'?'en-GB':'tr-TR',{day:'numeric',month:'long',year:'numeric'})}catch(e){return ''}};
 const thumb=(id,q)=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q||'mqdefault'}.jpg`;
 function loadVids(){if(!EMBED)return Promise.resolve(null);if(VIDS)return Promise.resolve(VIDS);
- return fetch('/api/videos').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.videos&&d.videos.length){VIDS=d.videos;if(!VSEL)VSEL=VIDS[0].id}return VIDS}).catch(()=>null)}
+ return fetch('/api/videos').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.videos&&d.videos.length){VIDS=d.videos.slice().sort((a,b)=>String(a.published).localeCompare(String(b.published)));if(!VSEL)VSEL=VIDS[0].id}return VIDS}).catch(()=>null)}
 function playVid(id){VSEL=id;VPLAY=true;watched.add(id);store.set('watched',[...watched]);try{A.stop()}catch(e){}if(location.hash!=='#yayinlar')location.hash='yayinlar';else{yay();window.scrollTo(0,0)}}
 function yay(){const x=t();$('y-title').textContent=x.yt;$('y-sub').textContent=x.ys;
  if(!EMBED){$('y-card').innerHTML=ytCard();$('y-note').textContent=x.ynote;return}
